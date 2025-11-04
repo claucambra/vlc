@@ -44,6 +44,7 @@ extern NSString * const VLCLibraryModelFavoriteGenresListReset;
 extern NSString * const VLCLibraryModelRecentsMediaListReset;
 extern NSString * const VLCLibraryModelRecentAudioMediaListReset;
 extern NSString * const VLCLibraryModelListOfShowsReset;
+extern NSString * const VLCLibraryModelListOfMoviesReset;
 extern NSString * const VLCLibraryModelListOfGroupsReset;
 
 extern NSString * const VLCLibraryModelAudioMediaItemDeleted;
@@ -104,6 +105,9 @@ extern NSString * const VLCLibraryModelDiscoveryFailed;
 
 @property (readonly) size_t numberOfShows;
 @property (readonly) NSArray <VLCMediaLibraryShow *> *listOfShows;
+
+@property (readonly) size_t numberOfMovies;
+@property (readonly) NSArray <VLCMediaLibraryMovie *> *listOfMovies;
 
 @property (readonly) size_t numberOfGroups;
 @property (readonly) NSArray <VLCMediaLibraryGroup *> *listOfGroups;
